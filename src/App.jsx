@@ -1,5 +1,5 @@
-import Container from "./src/Container"
-import Menu from "./src/Menu"
+import Container from "./components/Container"
+import Menu from "./components/Menu"
 
 function App() {
 
@@ -9,7 +9,7 @@ function App() {
 
       {/* <Menu /> */}
 
-      <Container color="yellow">
+      {/* <Container color="yellow">
         Something
       </Container>
 
@@ -26,8 +26,7 @@ function App() {
 
       <Container color="blue">
         <Menu />
-
-      </Container>
+      </Container> */}
 
     </>
   )
