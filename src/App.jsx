@@ -1,5 +1,9 @@
 import Container from "./components/Container"
+import Counter from "./components/Counter"
+import Events from "./components/Events"
 import Menu from "./components/Menu"
+
+import ReactPlayer from 'react-player'
 
 function App() {
 
@@ -27,6 +31,12 @@ function App() {
       <Container color="blue">
         <Menu />
       </Container> */}
+
+      {/* <ReactPlayer src='https://youtu.be/dQw4w9WgXcQ' volume={0.1} controls={true} width={"500px"}/> */}
+
+      {/* <Events /> */}
+
+      <Counter />
 
     </>
   )
